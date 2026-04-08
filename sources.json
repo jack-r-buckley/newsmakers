@@ -1,0 +1,14 @@
+{
+    "news": {
+        "sources": ["https://www.dropsitenews.com/feed", "https://www.scoop.co.nz/storyindex/index.rss", "https://theconversation.com/articles.atom?language=en", "https://jacobin.com/feed/", "https://www.declassifieduk.org/feed/", "https://redflag.org.au/rss/"],
+        "max_articles": 5
+    },
+    "longform": {
+        "sources": ["https://www.currentaffairs.org/news/rss.xml"],
+        "max_articles": 1
+    },
+    "blogs": {
+        "sources": ["https://thechaff.substack.com/feed"],
+        "max_articles": 1 
+    }
+}

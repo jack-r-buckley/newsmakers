@@ -1,0 +1,52 @@
+body {
+    font-family: serif;
+    line-height: 1.5;
+    margin: 5%;
+}
+
+h1 {
+    font-size: 1.4em;
+    margin-bottom: 0.3em;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 1.1em;
+    margin-top: 1em;
+    margin-bottom: 0px;
+    font-weight: 800;
+}
+
+h3 {
+    font-size: 1em;
+    margin-top: 0.8em;
+    margin-bottom: 0px;
+    font-weight: 600;
+
+}
+
+.meta {
+    font-size: 0.8em;
+    color: gray;
+    margin-bottom: 1em;
+}
+
+.article {
+    margin-bottom: 2em;
+}
+
+p {
+    margin-bottom: 0.8em;
+}
+
+blockquote {
+    border-left: 4px solid #ccc;
+    padding-left: 1em;
+    color: #555;
+    font-style: italic;
+}
+
+ul {
+  margin-top: 0;
+  margin-bottom: 0;
+}
